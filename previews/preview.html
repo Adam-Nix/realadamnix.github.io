@@ -1,0 +1,47 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Adam Nix: home page preview</title>
+<meta name="claude:search" content="A design preview of a personal portfolio home page. A full-screen hero reads Hello, I'm Adam over a landscape of rolling hills. Buttons switch between a starry night sky and three daytime variants: clear day, dawn and paper. Looks like a calm, spaced-out sky-scene portfolio landing page.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Exo+2:wght@300;500;700&display=swap">
+<style>
+*{box-sizing:border-box;margin:0}
+body{font-family:'Exo 2',sans-serif;min-height:100vh;overflow:hidden;position:relative;color:var(--ink);background:var(--sky);transition:color .8s}
+body{--sky:linear-gradient(#02060f,#06223a 55%,#0b5d6b);--ink:#fff;--nav:#fff;--h1:#031a2b;--h2:#020c16;--tg:0 0 30px #5eead4aa}
+body.d1{--sky:linear-gradient(#1f7fdc,#6fb8f2 55%,#cfeaff);--ink:#082a4d;--h1:#2e8b57;--h2:#1d6a42;--tg:none}
+body.d2{--sky:linear-gradient(#f4b7b0,#fcd5b8 50%,#fff1de);--ink:#3a1f33;--nav:#3a1f33;--h1:#8b6f9e;--h2:#5b4a7e;--tg:none}
+body.d3{--sky:#f3efe6;--ink:#10243d;--nav:#10243d;--h1:#1c3f66;--h2:#10243d;--tg:none}
+body.d1,body.d2,body.d3{--nav:#fff}body.d2,body.d3{--nav:#3a1f33}body.d3{--nav:#10243d}
+body.d1{--nav:#fff}
+.layer{position:absolute;inset:0;opacity:0;transition:opacity .9s;pointer-events:none}
+body:not(.d1):not(.d2):not(.d3) .night,body.d1 .l1,body.d2 .l2,body.d3 .l3{opacity:1}
+#st{position:absolute;width:1px;height:1px}
+.glow{position:absolute;left:50%;bottom:22%;width:130%;height:60%;transform:translateX(-50%);background:radial-gradient(ellipse at 50% 100%,#2dd4bf88,#1e6fd944 40%,transparent 70%)}
+.sun1{position:absolute;right:16%;top:15%;width:90px;height:90px;border-radius:50%;background:#fff;box-shadow:0 0 0 30px #ffffff33,0 0 140px 80px #fff8d6aa}
+.cl{position:absolute;background:#fff;border-radius:99px;filter:blur(14px);opacity:.75}
+.sun2{position:absolute;left:50%;bottom:19%;width:300px;height:300px;margin-left:-150px;border-radius:50%;background:radial-gradient(#fff3c4 0,#ffb27a 45%,#ff7e6b00 70%)}
+.sun3{position:absolute;left:50%;top:19%;width:150px;height:150px;margin-left:-75px;border-radius:50%;border:2px solid #10243d}
+.sun3b{position:absolute;left:50%;top:19%;width:150px;height:150px;margin-left:-75px;border-radius:50%;background:#ff6a3d;transform:scale(.45)}
+nav{position:absolute;top:0;left:0;right:0;display:flex;justify-content:space-between;align-items:center;padding:1rem 2.5rem;z-index:3;color:var(--nav);background:#0006;transition:all .8s}
+body.d1 nav,body.d2 nav,body.d3 nav{background:transparent}
+nav b{font-size:1.3rem;letter-spacing:.2em}nav div{display:flex;gap:2.2rem;letter-spacing:.15em;font-weight:500}nav a:first-child{border-bottom:2px solid currentColor}
+.hero{position:absolute;bottom:21%;left:0;right:0;text-align:center;z-index:2;padding:0 1rem}
+h1{font-weight:500;font-size:clamp(1.8rem,6vw,4.5rem);letter-spacing:.22em;text-transform:uppercase;text-shadow:var(--tg)}
+.hero p{margin-top:.8rem;font-weight:300;letter-spacing:.2em;font-size:1.1rem}
+svg{position:absolute;bottom:0;width:100%;height:30%;z-index:1}.a{fill:var(--h1);transition:fill .8s}.b{fill:var(--h2);transition:fill .8s}
+.sw{position:fixed;left:50%;bottom:14px;transform:translateX(-50%);z-index:9;display:flex;gap:4px;background:#000a;padding:5px;border-radius:99px;backdrop-filter:blur(6px)}
+.sw button{font:500 .8rem 'Exo 2',sans-serif;letter-spacing:.08em;color:#fff;background:none;border:0;padding:.5rem 1rem;border-radius:99px;cursor:pointer}
+.sw button[aria-pressed=true]{background:#fff;color:#000}
+@media(max-width:640px){nav div{gap:1rem;font-size:.8rem}}
+</style></head><body>
+<div class="layer night"><div id="st"></div><div class="glow"></div></div>
+<div class="layer l1"><div class="sun1"></div><div class="cl" style="left:8%;top:26%;width:240px;height:50px"></div><div class="cl" style="left:30%;top:38%;width:180px;height:38px"></div><div class="cl" style="right:6%;top:42%;width:260px;height:54px"></div></div>
+<div class="layer l2"><div class="sun2"></div></div>
+<div class="layer l3"><div class="sun3"></div><div class="sun3b"></div></div>
+<nav><b>AN</b><div><a>HOME</a><a>WORK</a><a>ABOUT</a><a>CV</a></div></nav>
+<div class="hero"><h1>Hello, I'm Adam</h1><p>Networks · Systems · Automation</p></div>
+<svg viewBox="0 0 1200 200" preserveAspectRatio="none"><path class="a" d="M0 120C200 40 400 40 600 90S1000 160 1200 80V200H0Z"/><path class="b" d="M0 150C250 90 450 100 650 130S1000 170 1200 120V200H0Z"/></svg>
+<div class="sw" role="group" aria-label="Theme"><button data-t="">Night</button><button data-t="d1">Day 1 · Clear</button><button data-t="d2">Day 2 · Dawn</button><button data-t="d3">Day 3 · Paper</button></div>
+<script>
+const s=document.getElementById("st");let t="";for(let i=0;i<160;i++)t+=`${Math.random()*100}vw ${Math.random()*70}vh 0 ${Math.random()*1.2}px rgba(255,255,255,${.3+Math.random()*.7}),`;s.style.boxShadow=t.slice(0,-1);
+const bs=[...document.querySelectorAll('.sw button')];
+function set(v){document.body.className=v;bs.forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.t===v)))}
+bs.forEach(b=>b.onclick=()=>set(b.dataset.t));set('');
+</script></body></html>
