@@ -3,6 +3,15 @@
 Adam's goal: redesign the site so it does NOT look AI-generated or like default Bootstrap.
 Read this before touching any HTML/CSS.
 
+## Chosen direction (Dec 2026): editorial / independent-studio look
+- Background warm off-white #F6F4EF; contrast sections deep charcoal #121211; ink #1A1A18; muted #5f5d56.
+- One accent, signal orange #E4572E, used sparingly (CTA button, underlines, dots). Never orange for small body text (contrast too low on off-white); orange buttons use ink text.
+- Fonts: Fraunces (headings, italic for emphasis) + Plus Jakarta Sans (body, labels). No other typefaces.
+- Asymmetric 12-column layouts, numbered work index (not card grids), generous whitespace, left-aligned.
+- Motion: subtle reveal on scroll and hover shifts only; respect prefers-reduced-motion.
+- No Bootstrap, no glow, no gradients, no night/dawn sky (dropped).
+- Reference preview: previews/editorial.html.
+
 ## Known tells of AI/vibe-coded sites (from web research, Dec 2026; practitioner opinion, not hard evidence)
 - Typography: Inter / Roboto / Arial / system default everywhere; one font weight doing all the work.
 - Colour: purple-to-blue gradients, gradient text for emphasis, cyan/neon accent on near-black, default Tailwind/Bootstrap palettes.
