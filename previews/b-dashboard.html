@@ -1,0 +1,21 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Look B</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap">
+<style>
+*{box-sizing:border-box;margin:0}body{background:radial-gradient(1200px 600px at 80% -10%,#12332f,#0a1110 60%);color:#e9f1ef;font:400 1rem/1.6 Inter,sans-serif;min-height:100vh;display:grid;place-items:center;padding:2rem}
+.win{width:min(1100px,100%);background:#0d1514;border:1px solid #1f2e2b;border-radius:18px;display:grid;grid-template-columns:210px 1fr;overflow:hidden;box-shadow:0 40px 80px #0009}
+aside{padding:1.4rem 1rem;border-right:1px solid #1f2e2b;display:flex;flex-direction:column;gap:.3rem}
+aside b{padding:.2rem .7rem 1.2rem;font-size:.95rem}aside a{padding:.55rem .8rem;border-radius:8px;color:#8fa39f;text-decoration:none;font-size:.9rem}
+aside a.on{background:#17302b;color:#e9f1ef}
+main{padding:1.6rem 2rem 2rem}.top{display:flex;justify-content:flex-end;gap:.6rem;margin-bottom:1rem}
+.top span{font-size:.8rem;padding:.4rem .9rem;border-radius:7px;border:1px solid #243532}.top .g{background:#2fbf86;color:#04140e;border:0;font-weight:600}
+.hero{display:grid;grid-template-columns:1fr 260px;gap:2rem;align-items:center}
+h1{font-size:2.8rem;line-height:1.1;letter-spacing:-.03em;font-weight:600}h1 em{color:#3ddc97;font-style:normal}
+.hero p{color:#9db0ac;margin:1rem 0}.hero img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:18px;border:1px solid #2a403b}
+h2{font-size:.95rem;margin:2rem 0 .8rem}.tiles{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem}
+.tiles div{background:#121c1a;border:1px solid #1f2e2b;border-radius:12px;padding:1rem}.tiles small{color:#8fa39f}.tiles b{display:block;margin:.3rem 0}
+.tiles i{display:block;height:70px;border-radius:8px;margin-bottom:.7rem;background:linear-gradient(135deg,#1c4a3f,#0f2824)}
+@media(max-width:800px){.win{grid-template-columns:1fr}aside{flex-direction:row;overflow:auto}.hero{grid-template-columns:1fr}}
+</style></head><body><div class="win"><aside><b>▣ Adam Nix</b><a class="on" href="#">About me</a><a href="#">Projects</a><a href="#">Experience</a><a href="#">Skills</a><a href="#">CV</a><a href="#">Contact</a></aside>
+<main><div class="top"><span>Open to work</span><span class="g">Get in touch</span></div>
+<div class="hero"><div><h1>Hi, I'm <em>Adam</em><br>Network &amp; Systems Engineer</h1><p>Final-year student at TUS. I build and automate networks, cloud and internal tools, from Cisco labs to production at Dell.</p><p style="font-size:.85rem">GitHub · LinkedIn · Email</p></div><img src="../images/profile.jpg" alt=""></div>
+<h2>Selected work</h2><div class="tiles"><div><i></i><b>Firewall review automation</b><small>Python · weeks to minutes</small></div><div><i></i><b>Natural-language DB chatbot</b><small>AI · Dell prototype</small></div><div><i></i><b>Home lab</b><small>Proxmox · VLANs · DNS</small></div></div></main></div></body></html>
