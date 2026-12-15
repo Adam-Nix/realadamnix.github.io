@@ -57,7 +57,7 @@ body.dark-mode {
 /* ---------- Base ---------- */
 *, *::before, *::after { box-sizing: border-box; }
 * { margin: 0; }
-html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; scroll-padding-top: calc(69px + 1rem); }  /* in-page jumps stop below the sticky header */
 /* scale everything up a little on big monitors (all sizes are rem-based) */
 @media (min-width: 1700px) { html { font-size: 106.25%; } }
 @media (min-width: 2100px) { html { font-size: 112.5%; } }
@@ -493,6 +493,8 @@ a.chip { text-decoration: none; }
 
 /* ---------- Footer ---------- */
 .site-footer { border-top: 1px solid var(--line); padding-block: 1.6rem; color: var(--muted); font-size: .92rem; }
+/* on phones, leave room under the footer so the back-to-top button never covers its links */
+@media (max-width: 720px) { .site-footer { padding-bottom: calc(1.6rem + 46px + 1.25rem); } }
 .site-footer .wrap { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 1rem; }
 .socials { display: flex; gap: .5rem; }
 .socials a {
