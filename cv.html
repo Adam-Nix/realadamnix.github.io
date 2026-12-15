@@ -41,6 +41,14 @@
     .resume-section + .resume-section { margin-top:2.5rem; }
     .section-title { font-size:1.5rem; font-weight:600; margin-bottom:1rem; }
     .meta { color: var(--text-muted,#555); font-size:0.9rem; }
+    #projects .list-group-item { background: transparent; color: var(--text-color); border-color: var(--border-color); padding-top: .85rem; padding-bottom: .85rem; }
+    #projects .list-group-item:first-child { padding-top: 0; }
+    #projects .list-group-item:last-child { padding-bottom: 0; }
+    #projects .list-group-item strong { font-family: var(--font-head); font-weight: 600; }
+    #projects a.list-group-item { text-decoration: none; transition: color .2s ease; }
+    #projects a.list-group-item strong { color: var(--primary-color); }
+    #projects a.list-group-item:hover strong { color: var(--hover-color); }
+    #projects a.list-group-item .bi { font-size: .8em; margin-left: .35rem; color: inherit; }
   </style>
   <script type="application/ld+json">
   {
@@ -95,7 +103,7 @@
     </nav>
   </header>
   <main id="main-content" class="container py-5" tabindex="-1">
-    <div class="row g-5">
+    <div class="row g-4 g-lg-5">
       <aside class="col-lg-3 d-none d-lg-block">
         <nav class="resume-toc position-sticky" style="top:6rem" aria-label="CV sections">
           <ul class="list-unstyled small mb-0">
@@ -218,7 +226,7 @@
           <h2 class="section-title h4">Selected Learning Projects</h2>
           <div class="list-group list-group-flush">
             <a class="list-group-item px-0" href="https://github.com/Adam-Nix/learnCircuitMinimisation" target="_blank" rel="noopener">
-              <strong>Circuit Minimization</strong><br><span class="small text-muted">Digital logic simplification techniques.</span>
+              <strong>Circuit Minimization<i class="bi bi-box-arrow-up-right" aria-hidden="true"></i></strong><br><span class="small text-muted">Digital logic simplification techniques.</span>
             </a>
             <div class="list-group-item px-0">
               <strong>Sequential Circuits</strong><br><span class="small text-muted">Latches, flip-flops, counters &amp; timing diagrams.</span>

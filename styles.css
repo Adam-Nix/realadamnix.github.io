@@ -1088,9 +1088,13 @@ body.dark-mode .net-bus::before {
 }
 
 @media (max-width: 480px) {
-    .net-bus { gap: 0.85rem; }
-    .net-icon-box { width: 48px; height: 48px; font-size: 1.2rem; }
-    .net-icon-box .bi { font-size: 1.1rem; }
+    /* four equal columns that always fit; the bus line runs between the first and last centres */
+    .net-bus { gap: 0.5rem; width: 100%; }
+    .net-bus-item { flex: 1 1 0; min-width: 0; }
+    .net-bus::before { left: calc((100% - 1.5rem) / 8); right: calc((100% - 1.5rem) / 8); }
+    .net-icon-box { width: 44px; height: 44px; font-size: 1.1rem; }
+    .net-icon-box .bi { font-size: 1rem; }
+    .net-tag { white-space: normal; text-align: center; }
 }
 
 /* Photo credit on the hero */
