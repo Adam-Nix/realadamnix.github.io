@@ -42,16 +42,16 @@ body.dark-mode {
     --accent-rgb: 245, 165, 36;
     --on-accent: #1a1612;
 
-    /* warm charcoal: near-black with a little warmth, so the amber reads like an old terminal */
-    --bg: #121110;
-    --surface: #1c1a17;
-    --surface-2: #25221e;
+    /* charcoal page with darker, recessed panels (like screens set into a rack) */
+    --bg: #171615;
+    --surface: #0f0f0e;
+    --surface-2: #1a1918;
     --text: #eee9e2;
     --text-2: #d4cdc3;
     --muted: #a69d91;
-    --line: rgba(255, 235, 210, 0.07);
-    --line-strong: rgba(255, 235, 210, 0.15);
-    --header-bg: rgba(18, 17, 16, 0.82);
+    --line: rgba(255, 255, 255, 0.08);
+    --line-strong: rgba(255, 255, 255, 0.15);
+    --header-bg: rgba(23, 22, 21, 0.82);
 }
 
 /* ---------- Base ---------- */
