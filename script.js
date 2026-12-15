@@ -89,6 +89,21 @@ document.addEventListener('DOMContentLoaded', () => {
 
         backToTop.addEventListener('click', () => {
             window.scrollTo({ top: 0, behavior: 'smooth' });
+            // Mobile browsers can stop a smooth scroll early (toolbar resizing, content
+            // changing height). If it stalls short of the top and the user hasn't
+            // scrolled themselves, finish the job.
+            let userScrolled = false;
+            const cancel = () => { userScrolled = true; };
+            const opts = { once: true, passive: true };
+            window.addEventListener('touchstart', cancel, opts);
+            window.addEventListener('wheel', cancel, opts);
+            let last = -1;
+            const check = setInterval(() => {
+                const y = window.scrollY;
+                if (userScrolled || y === 0) { clearInterval(check); return; }
+                if (y === last) { clearInterval(check); window.scrollTo(0, 0); }
+                last = y;
+            }, 200);
         });
     }
 });
