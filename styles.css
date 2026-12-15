@@ -274,7 +274,7 @@ a.chip { text-decoration: none; }
 }
 .hero-inner {
     position: relative;
-    min-height: clamp(480px, 82vh, 900px);
+    min-height: max(480px, calc(100svh - 69px));   /* fills the screen under the 68px header + 1px border */
     display: flex; flex-direction: column; justify-content: center; align-items: flex-start;
     padding-block: clamp(3rem, 7vw, 6rem);
 }
