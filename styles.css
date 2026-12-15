@@ -1,6 +1,6 @@
 /* ==========================================================================
    adamnix.com — hand-written stylesheet (no framework)
-   Look: dark navy panels, NYC skyline hero, amber accent, terminal.
+   Look: charcoal page, recessed panels, NYC skyline hero, amber accent, terminal.
    Signature details: clipped-corner panels with an amber "status light",
    switch-port style skill tags, a dashed "cable" timeline.
    ========================================================================== */
@@ -28,7 +28,7 @@
     --font-head: 'Space Grotesk', var(--font-sans);
     --font-mono: 'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace;
 
-    --wrap: 1180px;
+    --wrap: 1360px;
     --gutter: clamp(1rem, 4vw, 2rem);
     --gap: clamp(1rem, 2.2vw, 1.5rem);
     --radius: 3px;
@@ -58,6 +58,9 @@ body.dark-mode {
 *, *::before, *::after { box-sizing: border-box; }
 * { margin: 0; }
 html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+/* scale everything up a little on big monitors (all sizes are rem-based) */
+@media (min-width: 1700px) { html { font-size: 106.25%; } }
+@media (min-width: 2100px) { html { font-size: 112.5%; } }
 body {
     background: var(--bg);
     color: var(--text);
@@ -263,14 +266,17 @@ a.chip { text-decoration: none; }
 .actions { display: flex; flex-wrap: wrap; gap: .8rem; margin-top: .6rem; }
 
 /* ---------- Home: hero ---------- */
-.hero {
+.hero {                    /* full-bleed: the photo runs edge to edge, text lines up with the content */
     position: relative; isolation: isolate; overflow: hidden;
-    min-height: clamp(460px, 78vh, 760px);
-    display: flex; flex-direction: column; justify-content: center; align-items: flex-start;
-    padding: clamp(2rem, 6vw, 5rem);
-    border-radius: var(--radius);
+    margin-top: calc(-1 * clamp(1.25rem, 3vw, 2rem));
     color: #fff;
     background: #111 url('images/nyc-hero.jpg') center 40% / cover no-repeat;
+}
+.hero-inner {
+    position: relative;
+    min-height: clamp(480px, 82vh, 900px);
+    display: flex; flex-direction: column; justify-content: center; align-items: flex-start;
+    padding-block: clamp(3rem, 7vw, 6rem);
 }
 .hero::before {            /* left-weighted shade keeps the text readable */
     content: ""; position: absolute; inset: 0; z-index: -1;
@@ -279,7 +285,7 @@ a.chip { text-decoration: none; }
         linear-gradient(0deg, rgba(18, 15, 12, .6) 0%, transparent 40%);
 }
 .hero h1 {
-    font-size: clamp(3rem, 9vw, 6.2rem); font-weight: 700; letter-spacing: -0.04em; line-height: 1;
+    font-size: clamp(3rem, 8vw, 7.5rem); font-weight: 700; letter-spacing: -0.04em; line-height: 1;
     text-shadow: 0 4px 24px rgba(0, 0, 0, .5);
 }
 .hero-sub { font-size: clamp(1.1rem, 2vw, 1.4rem); font-weight: 500; margin: 1rem 0 2rem; max-width: 40rem; color: rgba(255, 255, 255, .92); }
@@ -288,18 +294,18 @@ a.chip { text-decoration: none; }
 .hero .btn-ghost { border-color: rgba(255, 255, 255, .85); color: #fff; }
 .hero .btn-ghost:hover { background: rgba(255, 255, 255, .12); color: #fff; }
 .hero-cue {
-    position: absolute; left: clamp(2rem, 6vw, 5rem); bottom: 1.4rem;
+    position: absolute; left: 0; bottom: 1.4rem;
     color: rgba(255, 255, 255, .75); font-size: 1.6rem; text-decoration: none;
     animation: bob 2s ease-in-out 1.5s infinite;
 }
 .hero-cue:hover { color: #fff; }
 @keyframes bob { 50% { transform: translateY(8px); } }
 .hero-credit {
-    position: absolute; right: 1.4rem; bottom: 1.1rem;
+    position: absolute; right: 0; bottom: 1.1rem;
     font: 500 .74rem/1 var(--font-mono); color: rgba(255, 255, 255, .78);
     text-shadow: 0 1px 3px rgba(0, 0, 0, .8);
 }
-.hero > :not(.hero-cue, .hero-credit) { animation: rise .8s var(--ease) both; }
+.hero-inner > :not(.hero-cue, .hero-credit) { animation: rise .8s var(--ease) both; }
 .hero-sub { animation-delay: .1s !important; }
 .hero .actions { animation-delay: .2s !important; }
 @keyframes rise { from { opacity: 0; transform: translateY(16px); } }
