@@ -5,9 +5,11 @@ Read this before touching any HTML/CSS.
 
 ## Current direction (Dec 2026): keep the existing site, make it more personal
 Adam reviewed many redesigns (space scene, dashboard, editorial, terminal, etc.) and prefers the site he has:
-dark navy cards, his own NYC skyline photo as the hero, the terminal demo, Bootstrap layout.
+dark navy cards, his own NYC skyline photo as the hero, the terminal demo.
 Do NOT propose full redesigns again unless he asks. Improve the existing site in small steps.
-- Accent is amber, defined once in styles.css (:root --primary-color / --accent-rgb / --on-primary, with dark-mode values in body.dark-mode). Never hard-code accent colours.
+- Bootstrap CSS/JS was removed (Dec 2026); all styling is hand-written in styles.css. Only Bootstrap Icons (bi-*) remain, from the CDN.
+- CSS system: notched clip-path .panel with an amber status-light bar, .chip port labels, dashed .timeline cable, bento .home-grid (grid-template-areas), CSS-only scroll progress and .reveal (scroll-driven animations), mobile menu via .menu-btn in script.js.
+- Accent is amber, defined once in styles.css (:root --accent / --accent-rgb / --on-accent, with dark-mode values in body.dark-mode). Never hard-code accent colours.
 - Hero is left-aligned, with a "Shot by me · New York City" credit (the photo is his).
 - Ideas offered but not yet chosen: interactive terminal using his real home lab, adding his Just Lift app as a project, a Dell results highlight strip, left-aligning the other pages' headers.
 - An editorial redesign (off-white, Fraunces serif, orange accent) was built and rejected.

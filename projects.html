@@ -29,7 +29,6 @@
     <meta name="twitter:title" content="Projects | Adam Nix">
     <meta name="twitter:description" content="Industry work, a final year project, digital circuits and a self-hosted home lab.">
     <meta name="twitter:image" content="https://adamnix.com/images/social-preview.jpg">
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
     <link rel="preload" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@500;700&family=Space+Grotesk:wght@500;600;700&display=swap" as="style" onload="this.onload=null;this.rel='stylesheet'">
     <noscript><link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@500;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet"></noscript>
     <link rel="preload" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.7.2/font/bootstrap-icons.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
@@ -52,351 +51,126 @@
         </script>
 </head>
 <body>
+
         <script>
             (function(){try{var p=localStorage.getItem('darkModePreference');if(p==='dark'||(p===null&&window.matchMedia('(prefers-color-scheme: dark)').matches)){document.body.classList.add('dark-mode');}}catch(e){}})();
         </script>
-        <a class="skip-link" href="#main-content">Skip to main content</a>
-    <header>
-        <nav class="navbar navbar-expand-lg navbar-dark">
-            <div class="container">
-                <a class="navbar-brand" href="index.html">Adam Nix</a>
-                <div class="d-flex align-items-center gap-2 order-lg-last ms-lg-3">
-                    <button id="dark-mode-toggle" class="theme-toggle" aria-label="Toggle dark mode">
-                        <div class="toggle-icons" aria-hidden="true">
-                            <img src="images/sun.png" alt="" class="sun-icon" width="24" height="24">
-                            <img src="images/moon.png" alt="" class="moon-icon" width="24" height="24">
-                        </div>
-                        <div class="toggle-handle" aria-hidden="true"></div>
-                    </button>
-                    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
-                        <span class="navbar-toggler-icon"></span>
-                    </button>
-                </div>
-                <div class="collapse navbar-collapse" id="navbarNav">
-                    <ul class="navbar-nav ms-auto">
-                        <li class="nav-item"><a class="nav-link" href="index.html">About</a></li>
-                        <li class="nav-item"><a class="nav-link active" href="projects.html" aria-current="page">Projects</a></li>
-                        <li class="nav-item"><a class="nav-link" href="cv.html">CV</a></li>
-                        <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
-                    </ul>
-                </div>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+    <div class="progress" aria-hidden="true"></div>
+    <header class="site-header">
+        <nav class="nav wrap" aria-label="Main">
+            <a class="brand" href="index.html">Adam Nix</a>
+            <div class="nav-panel" id="nav-panel">
+                <ul class="nav-links">
+                    <li><a href="index.html">About</a></li>
+                    <li><a href="projects.html" aria-current="page">Projects</a></li>
+                    <li><a href="cv.html">CV</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
             </div>
+            <button id="dark-mode-toggle" class="theme-toggle" aria-label="Toggle dark mode">
+                <span class="toggle-icons" aria-hidden="true">
+                    <img src="images/sun.png" alt="" class="sun-icon" width="24" height="24">
+                    <img src="images/moon.png" alt="" class="moon-icon" width="24" height="24">
+                </span>
+                <span class="toggle-handle" aria-hidden="true"></span>
+            </button>
+            <button class="menu-btn" type="button" aria-controls="nav-panel" aria-expanded="false" aria-label="Open menu"><span></span></button>
         </nav>
     </header>
 
-    <main id="main-content" class="container py-5" tabindex="-1">
-        <section class="mb-5 text-center">
-            <h1 class="display-5 fw-bold mb-3">Projects</h1>
-            <p class="lead mb-4">Industry work, coursework and my home lab</p>
-            <div class="d-flex flex-wrap justify-content-center gap-3">
-                <a href="index.html" class="btn btn-primary">
-                    <i class="bi bi-person me-2"></i>About Me
-                </a>
-                <a href="https://github.com/Adam-Nix?tab=repositories" target="_blank" rel="noopener noreferrer" class="btn btn-outline-primary">
-                    <i class="bi bi-github me-2"></i>View All Projects
-                </a>
+    <main id="main-content" class="wrap" tabindex="-1">
+        <section class="page-head">
+            <h1>Projects<span class="dot">.</span></h1>
+            <p>Industry work, coursework and my home lab</p>
+            <div class="actions">
+                <a href="index.html" class="btn btn-solid"><i class="bi bi-person" aria-hidden="true"></i>About Me</a>
+                <a href="https://github.com/Adam-Nix?tab=repositories" target="_blank" rel="noopener noreferrer" class="btn btn-ghost"><i class="bi bi-github" aria-hidden="true"></i>View All Projects</a>
             </div>
         </section>
 
-        <!-- Industry Work Card: kept deliberately high-level (internal work) -->
-        <div class="card mb-5">
-            <div class="card-body">
-                <h2 class="card-title mb-2">
-                    <i class="bi bi-briefcase me-2"></i>
-                    Industry Work
-                </h2>
-                <p class="mb-4">From my IT internship at Dell Technologies (2026). This work was internal, so it's described at a high level.</p>
-                <div class="row g-4">
-                    <div class="col-md-4">
-                        <div class="project-card h-100">
-                            <div class="d-flex align-items-center mb-3">
-                                <i class="bi bi-tools me-3 h3 mb-0"></i>
-                                <h3 class="h5 mb-0">Internal Tooling</h3>
-                            </div>
-                            <p class="mb-2">Built tools to support the wider business.</p>
-                            <div class="d-flex flex-wrap gap-2">
-                                <span class="badge badge-skill">Development</span>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="col-md-4">
-                        <div class="project-card h-100">
-                            <div class="d-flex align-items-center mb-3">
-                                <i class="bi bi-gear me-3 h3 mb-0"></i>
-                                <h3 class="h5 mb-0">Process Automation</h3>
-                            </div>
-                            <p class="mb-2">Automated manual IT processes.</p>
-                            <div class="d-flex flex-wrap gap-2">
-                                <span class="badge badge-skill">Automation</span>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="col-md-4">
-                        <div class="project-card h-100">
-                            <div class="d-flex align-items-center mb-3">
-                                <i class="bi bi-stars me-3 h3 mb-0"></i>
-                                <h3 class="h5 mb-0">AI in IT Workflows</h3>
-                            </div>
-                            <p class="mb-2">Explored practical uses of AI in day-to-day IT work.</p>
-                            <div class="d-flex flex-wrap gap-2">
-                                <span class="badge badge-skill">AI</span>
-                            </div>
-                        </div>
-                    </div>
+        <div class="stack">
+            <!-- Kept deliberately high-level: this was internal work -->
+            <section class="panel reveal" aria-labelledby="industry-h">
+                <h2 class="panel-head" id="industry-h"><i class="bi bi-briefcase" aria-hidden="true"></i>Industry Work</h2>
+                <p class="lede">From my IT internship at Dell Technologies (2026). This work was internal, so it's described at a high level.</p>
+                <div class="trio">
+                    <div class="item"><h3 class="sub-head"><i class="bi bi-tools" aria-hidden="true"></i>Internal Tooling</h3><p>Built tools to support the wider business.</p><ul class="chips"><li class="chip">Development</li></ul></div>
+                    <div class="item"><h3 class="sub-head"><i class="bi bi-gear" aria-hidden="true"></i>Process Automation</h3><p>Automated manual IT processes.</p><ul class="chips"><li class="chip">Automation</li></ul></div>
+                    <div class="item"><h3 class="sub-head"><i class="bi bi-stars" aria-hidden="true"></i>AI in IT Workflows</h3><p>Explored practical uses of AI in day-to-day IT work.</p><ul class="chips"><li class="chip">AI</li></ul></div>
                 </div>
-            </div>
-        </div>
+            </section>
 
-        <div class="row g-4">
-            <!-- Final Year Project Card -->
-            <div class="col-lg-6">
-                <div class="card h-100">
-                    <div class="card-body">
-                        <h2 class="card-title mb-4">
-                            <i class="bi bi-shield-lock me-2"></i>
-                            Final Year Project
-                        </h2>
-                        <div class="project-card">
-                            <div class="d-flex align-items-center mb-3">
-                                <i class="bi bi-graph-up me-3 h3 mb-0"></i>
-                                <h3 class="h5 mb-0">Final Year Project (in progress)</h3>
-                            </div>
-                            <p class="mb-2">Machine learning detection of malicious traffic from encrypted connection metadata.</p>
-                            <div class="d-flex flex-wrap gap-2">
-                                <span class="badge badge-skill">Python</span>
-                                <span class="badge badge-skill">scikit-learn</span>
-                                <span class="badge badge-skill">TLS Fingerprinting</span>
-                            </div>
-                        </div>
+            <div class="split">
+                <section class="panel reveal" aria-labelledby="fyp-h">
+                    <h2 class="panel-head" id="fyp-h"><i class="bi bi-shield-lock" aria-hidden="true"></i>Final Year Project</h2>
+                    <div class="item">
+                        <h3 class="sub-head"><i class="bi bi-graph-up" aria-hidden="true"></i>Final Year Project (in progress)</h3>
+                        <p>Machine learning detection of malicious traffic from encrypted connection metadata.</p>
+                        <ul class="chips"><li class="chip">Python</li><li class="chip">scikit-learn</li><li class="chip">TLS Fingerprinting</li></ul>
                     </div>
-                </div>
-            </div>
-            <!-- Digital Circuits Card -->
-            <div class="col-lg-6">
-                <div class="card h-100">
-                    <div class="card-body">
-                        <h2 class="card-title mb-4">
-                            <i class="bi bi-cpu me-2"></i>
-                            Digital Circuits
-                        </h2>
-                        <div class="project-card mb-4">
-                            <div class="d-flex align-items-center mb-3">
-                                <i class="bi bi-diagram-3 me-3 h3 mb-0"></i>
-                                <h3 class="h5 mb-0">Circuit Minimization</h3>
-                            </div>
-                            <p class="mb-2">Exploring logic reduction & simplification techniques.</p>
-                            <a href="https://github.com/Adam-Nix/learnCircuitMinimisation" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-primary">
-                                <i class="bi bi-github me-2"></i>View Project
-                            </a>
-                        </div>
-                        <div class="project-card">
-                            <div class="d-flex align-items-center mb-3">
-                                <i class="bi bi-cpu me-3 h3 mb-0"></i>
-                                <h3 class="h5 mb-0">Sequential Circuits</h3>
-                            </div>
-                            <p class="mb-2">Design and analysis of state-driven digital systems — from latches and flip-flops through to counters and timing.</p>
-                            <div class="d-flex flex-wrap gap-2">
-                                <span class="badge badge-skill">SR / D Latches</span>
-                                <span class="badge badge-skill">JK Flip-Flops</span>
-                                <span class="badge badge-skill">PRE &amp; CLR</span>
-                                <span class="badge badge-skill">Pulse Detector</span>
-                                <span class="badge badge-skill">Up / Down Counters</span>
-                                <span class="badge badge-skill">Timing Diagrams</span>
-                                <span class="badge badge-skill">Clock Signals</span>
-                            </div>
-                        </div>
+                </section>
+                <section class="panel reveal" aria-labelledby="circ-h">
+                    <h2 class="panel-head" id="circ-h"><i class="bi bi-cpu" aria-hidden="true"></i>Digital Circuits</h2>
+                    <div class="item">
+                        <h3 class="sub-head"><i class="bi bi-diagram-3" aria-hidden="true"></i>Circuit Minimization</h3>
+                        <p>Exploring logic reduction &amp; simplification techniques.</p>
+                        <a href="https://github.com/Adam-Nix/learnCircuitMinimisation" target="_blank" rel="noopener noreferrer" class="btn btn-solid btn-sm"><i class="bi bi-github" aria-hidden="true"></i>View Project<i class="bi bi-arrow-up-right" aria-hidden="true"></i></a>
                     </div>
-                </div>
+                    <div class="item">
+                        <h3 class="sub-head"><i class="bi bi-cpu" aria-hidden="true"></i>Sequential Circuits</h3>
+                        <p>Design and analysis of state-driven digital systems — from latches and flip-flops through to counters and timing.</p>
+                        <ul class="chips"><li class="chip">SR / D Latches</li><li class="chip">JK Flip-Flops</li><li class="chip">PRE &amp; CLR</li><li class="chip">Pulse Detector</li><li class="chip">Up / Down Counters</li><li class="chip">Timing Diagrams</li><li class="chip">Clock Signals</li></ul>
+                    </div>
+                </section>
             </div>
-        </div>
 
-        <!-- Home Lab Card -->
-        <div class="card mt-5">
-            <div class="card-body">
-                <h2 class="card-title mb-4">
-                    <i class="bi bi-hdd-network me-2"></i>
-                    Home Lab & Services
-                </h2>
-                <figure class="net-diagram mb-4" aria-label="Home lab network topology: TP-Link Router connects to TrueNAS, Jellyfin, AdGuard and Twingate">
-                    <div class="net-node">
-                        <div class="net-icon-box" aria-hidden="true">🌐</div>
-                        <div class="net-name">Internet</div>
-                        <div class="net-tag">ISP</div>
-                    </div>
-                    <div class="net-wire-v"></div>
-                    <div class="net-node">
-                        <div class="net-icon-box"><i class="bi bi-router" aria-hidden="true"></i></div>
-                        <div class="net-name">TP-Link Router</div>
-                        <div class="net-tag">DHCP · WPA3</div>
-                    </div>
-                    <div class="net-wire-v"></div>
+            <section class="panel reveal" aria-labelledby="lab-h">
+                <h2 class="panel-head" id="lab-h"><i class="bi bi-hdd-network" aria-hidden="true"></i>Home Lab &amp; Services</h2>
+                <figure class="net-diagram" aria-label="Home lab network topology: TP-Link Router connects to TrueNAS, Jellyfin, AdGuard and Twingate">
+                    <div class="net-node"><div class="net-icon-box" aria-hidden="true">🌐</div><div class="net-name">Internet</div><div class="net-tag">ISP</div></div>
+                    <div class="net-wire"></div>
+                    <div class="net-node"><div class="net-icon-box"><i class="bi bi-router" aria-hidden="true"></i></div><div class="net-name">TP-Link Router</div><div class="net-tag">DHCP · WPA3</div></div>
+                    <div class="net-wire"></div>
                     <div class="net-bus">
-                        <div class="net-bus-item">
-                            <div class="net-wire-v"></div>
-                            <div class="net-node">
-                                <div class="net-icon-box"><i class="bi bi-hdd-stack" aria-hidden="true"></i></div>
-                                <div class="net-name">TrueNAS</div>
-                                <div class="net-tag">Storage</div>
-                            </div>
-                        </div>
-                        <div class="net-bus-item">
-                            <div class="net-wire-v"></div>
-                            <div class="net-node">
-                                <div class="net-icon-box"><i class="bi bi-play-btn" aria-hidden="true"></i></div>
-                                <div class="net-name">Jellyfin</div>
-                                <div class="net-tag">Media</div>
-                            </div>
-                        </div>
-                        <div class="net-bus-item">
-                            <div class="net-wire-v"></div>
-                            <div class="net-node">
-                                <div class="net-icon-box"><i class="bi bi-shield-check" aria-hidden="true"></i></div>
-                                <div class="net-name">AdGuard</div>
-                                <div class="net-tag">DNS · DoH</div>
-                            </div>
-                        </div>
-                        <div class="net-bus-item">
-                            <div class="net-wire-v"></div>
-                            <div class="net-node">
-                                <div class="net-icon-box"><i class="bi bi-shield-lock" aria-hidden="true"></i></div>
-                                <div class="net-name">Twingate</div>
-                                <div class="net-tag">Zero Trust</div>
-                            </div>
-                        </div>
+                        <div><div class="net-wire"></div><div class="net-node"><div class="net-icon-box"><i class="bi bi-hdd-stack" aria-hidden="true"></i></div><div class="net-name">TrueNAS</div><div class="net-tag">Storage</div></div></div>
+                        <div><div class="net-wire"></div><div class="net-node"><div class="net-icon-box"><i class="bi bi-play-btn" aria-hidden="true"></i></div><div class="net-name">Jellyfin</div><div class="net-tag">Media</div></div></div>
+                        <div><div class="net-wire"></div><div class="net-node"><div class="net-icon-box"><i class="bi bi-shield-check" aria-hidden="true"></i></div><div class="net-name">AdGuard</div><div class="net-tag">DNS · DoH</div></div></div>
+                        <div><div class="net-wire"></div><div class="net-node"><div class="net-icon-box"><i class="bi bi-shield-lock" aria-hidden="true"></i></div><div class="net-name">Twingate</div><div class="net-tag">Zero Trust</div></div></div>
                     </div>
                 </figure>
-
-                <div class="row g-4">
-                    <div class="col-md-6">
-                        <div class="project-card mb-4">
-                            <div class="d-flex align-items-center mb-2">
-                                <i class="bi bi-hdd-stack me-2 h5 mb-0"></i>
-                                <h3 class="h6 mb-0">TrueNAS Storage</h3>
-                            </div>
-                            <ul class="small mb-0 ps-3">
-                                <li>Central NAS handling storage and data organization for the lab.</li>
-                                <li>Hosts media and lab files for other services.</li>
-                            </ul>
-                        </div>
-                        <div class="project-card mb-4">
-                            <div class="d-flex align-items-center mb-2">
-                                <i class="bi bi-play-btn me-2 h5 mb-0"></i>
-                                <h3 class="h6 mb-0">Jellyfin Media Server</h3>
-                            </div>
-                            <ul class="small mb-0 ps-3">
-                                <li>Self-hosted media streaming pointing at NAS storage.</li>
-                                <li>Handles transcoding and library management.</li>
-                            </ul>
-                        </div>
-                        <div class="project-card mb-0">
-                            <div class="d-flex align-items-center mb-2">
-                                <i class="bi bi-diagram-3 me-2 h5 mb-0"></i>
-                                <h3 class="h6 mb-0">Router & DHCP</h3>
-                            </div>
-                            <ul class="small mb-0 ps-3">
-                                <li>Runs DHCP with static reservations for key hosts.</li>
-                                <li>Provides the foundation for VLAN segmentation.</li>
-                            </ul>
-                        </div>
-                    </div>
-                    <div class="col-md-6">
-                        <div class="project-card mb-4">
-                            <div class="d-flex align-items-center mb-2">
-                                <i class="bi bi-shield-lock me-2 h5 mb-0"></i>
-                                <h3 class="h6 mb-0">Twingate Secure Access</h3>
-                            </div>
-                            <ul class="small mb-0 ps-3">
-                                <li>Remote private access without opening inbound ports.</li>
-                                <li>Resource-based access vs broad network exposure.</li>
-                            </ul>
-                        </div>
-                        <div class="project-card mb-4">
-                            <div class="d-flex align-items-center mb-2">
-                                <i class="bi bi-shield-check me-2 h5 mb-0"></i>
-                                <h3 class="h6 mb-0">AdGuard Local DNS</h3>
-                            </div>
-                            <ul class="small mb-0 ps-3">
-                                <li>DNS-based ad & tracker filtering for local devices.</li>
-                                <li>Upstream DoH resolvers (e.g., Quad9 / Cloudflare).</li>
-                            </ul>
-                        </div>
-                        <div class="project-card mb-0">
-                            <div class="d-flex align-items-center mb-2">
-                                <i class="bi bi-wifi me-2 h5 mb-0"></i>
-                                <h3 class="h6 mb-0">TP-Link Router Setup</h3>
-                            </div>
-                            <ul class="small mb-0 ps-3">
-                                <li>Changed default admin password & updated firmware.</li>
-                                <li>Configured secure Wi‑Fi (WPA2/WPA3) & disabled WPS.</li>
-                                <li>Set local DNS to AdGuard for unified filtering.</li>
-                                <li>Defined DHCP scope & key static reservations.</li>
-                            </ul>
-                        </div>
-                    </div>
+                <div class="service-grid">
+                    <div><h3 class="sub-head"><i class="bi bi-hdd-stack" aria-hidden="true"></i>TrueNAS Storage</h3><ul class="ticks"><li>Central NAS handling storage and data organization for the lab.</li><li>Hosts media and lab files for other services.</li></ul></div>
+                    <div><h3 class="sub-head"><i class="bi bi-shield-lock" aria-hidden="true"></i>Twingate Secure Access</h3><ul class="ticks"><li>Remote private access without opening inbound ports.</li><li>Resource-based access vs broad network exposure.</li></ul></div>
+                    <div><h3 class="sub-head"><i class="bi bi-play-btn" aria-hidden="true"></i>Jellyfin Media Server</h3><ul class="ticks"><li>Self-hosted media streaming pointing at NAS storage.</li><li>Handles transcoding and library management.</li></ul></div>
+                    <div><h3 class="sub-head"><i class="bi bi-shield-check" aria-hidden="true"></i>AdGuard Local DNS</h3><ul class="ticks"><li>DNS-based ad &amp; tracker filtering for local devices.</li><li>Upstream DoH resolvers (e.g., Quad9 / Cloudflare).</li></ul></div>
+                    <div><h3 class="sub-head"><i class="bi bi-diagram-3" aria-hidden="true"></i>Router &amp; DHCP</h3><ul class="ticks"><li>Runs DHCP with static reservations for key hosts.</li><li>Provides the foundation for VLAN segmentation.</li></ul></div>
+                    <div><h3 class="sub-head"><i class="bi bi-wifi" aria-hidden="true"></i>TP-Link Router Setup</h3><ul class="ticks"><li>Changed default admin password &amp; updated firmware.</li><li>Configured secure Wi‑Fi (WPA2/WPA3) &amp; disabled WPS.</li><li>Set local DNS to AdGuard for unified filtering.</li><li>Defined DHCP scope &amp; key static reservations.</li></ul></div>
                 </div>
-            </div>
-        </div>
+            </section>
 
-        <div class="card mt-5">
-            <div class="card-body">
-                <h2 class="card-title mb-4">
-                    <i class="bi bi-trophy me-2"></i>
-                    Summary of Focus Areas
-                </h2>
-                <div class="row g-4 small">
-                    <div class="col-md-4">
-                        <h3 class="h6 text-uppercase">Digital Logic</h3>
-                        <ul class="list-unstyled mb-0">
-                            <li><i class="bi bi-check2 me-1"></i>Circuit Design</li>
-                            <li><i class="bi bi-check2 me-1"></i>Logic Minimization</li>
-                            <li><i class="bi bi-check2 me-1"></i>Sequential Systems</li>
-                        </ul>
-                    </div>
-                    <div class="col-md-4">
-                        <h3 class="h6 text-uppercase">Cloud & Virtualization</h3>
-                        <ul class="list-unstyled mb-0">
-                            <li><i class="bi bi-check2 me-1"></i>AWS Basics</li>
-                            <li><i class="bi bi-check2 me-1"></i>Proxmox VMs</li>
-                            <li><i class="bi bi-check2 me-1"></i>Linux Administration</li>
-                            <li><i class="bi bi-check2 me-1"></i>Virtual Networks</li>
-                        </ul>
-                    </div>
-                    <div class="col-md-4">
-                        <h3 class="h6 text-uppercase">Home Lab</h3>
-                        <ul class="list-unstyled mb-0">
-                            <li><i class="bi bi-check2 me-1"></i>TrueNAS + Jellyfin</li>
-                            <li><i class="bi bi-check2 me-1"></i>Twingate Remote Access</li>
-                            <li><i class="bi bi-check2 me-1"></i>AdGuard DNS</li>
-                        </ul>
-                    </div>
+            <section class="panel reveal" aria-labelledby="focus-h">
+                <h2 class="panel-head" id="focus-h"><i class="bi bi-trophy" aria-hidden="true"></i>Summary of Focus Areas</h2>
+                <div class="focus">
+                    <div><h3 class="label">Digital Logic</h3><ul class="ticks"><li>Circuit Design</li><li>Logic Minimization</li><li>Sequential Systems</li></ul></div>
+                    <div><h3 class="label">Cloud &amp; Virtualization</h3><ul class="ticks"><li>AWS Basics</li><li>Proxmox VMs</li><li>Linux Administration</li><li>Virtual Networks</li></ul></div>
+                    <div><h3 class="label">Home Lab</h3><ul class="ticks"><li>TrueNAS + Jellyfin</li><li>Twingate Remote Access</li><li>AdGuard DNS</li></ul></div>
                 </div>
-            </div>
+            </section>
         </div>
     </main>
 
-    <button id="back-to-top" class="back-to-top btn btn-primary" aria-label="Back to top">
-        <i class="bi bi-arrow-up"></i>
-    </button>
-
-    <footer class="py-4">
-        <div class="container">
-            <div class="row align-items-center">
-                <div class="col-md-6 text-center text-md-start">
-                    <p class="mb-0">&copy; <span id="year"></span> Adam Nix. All rights reserved.</p>
-                </div>
-                <div class="col-md-6 text-center text-md-end">
-                    <a href="https://github.com/Adam-Nix" class="text-decoration-none me-3" target="_blank" rel="noopener noreferrer">
-                        <i class="bi bi-github"></i>
-                    </a>
-                    <a href="https://www.linkedin.com/in/realadamnix/" class="text-decoration-none" target="_blank" rel="noopener noreferrer">
-                        <i class="bi bi-linkedin"></i>
-                    </a>
-                </div>
+    <button id="back-to-top" class="back-to-top" aria-label="Back to top"><i class="bi bi-arrow-up" aria-hidden="true"></i></button>
+    <footer class="site-footer">
+        <div class="wrap">
+            <p>&copy; <span id="year"></span> Adam Nix. All rights reserved.</p>
+            <div class="socials">
+                <a href="https://github.com/Adam-Nix" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="bi bi-github" aria-hidden="true"></i></a>
+                <a href="https://www.linkedin.com/in/realadamnix/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="bi bi-linkedin" aria-hidden="true"></i></a>
             </div>
         </div>
     </footer>
 
     <script src="script.js"></script>
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
 </body>
 </html>

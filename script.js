@@ -53,6 +53,20 @@ document.addEventListener('DOMContentLoaded', () => {
         }
     });
 
+    // Mobile menu (replaces Bootstrap's collapse)
+    const header = document.querySelector('.site-header');
+    const menuBtn = document.querySelector('.menu-btn');
+    if (header && menuBtn) {
+        const setOpen = open => {
+            header.classList.toggle('open', open);
+            menuBtn.setAttribute('aria-expanded', String(open));
+        };
+        menuBtn.addEventListener('click', () => setOpen(!header.classList.contains('open')));
+        document.addEventListener('keydown', e => { if (e.key === 'Escape') setOpen(false); });
+        document.addEventListener('click', e => { if (!header.contains(e.target)) setOpen(false); });
+        header.querySelectorAll('.nav-links a').forEach(a => a.addEventListener('click', () => setOpen(false)));
+    }
+
     // Initial Setup
     initializeDarkMode();
     initTerminal();
@@ -162,7 +176,7 @@ function initTerminal() {
         }
     }
 
-    const termCard = output.closest('.card');
+    const termCard = output.closest('.panel') || output;
     if (!termCard) { run(); return; }
     const obs = new IntersectionObserver(entries => {
         if (entries[0].isIntersecting) { obs.disconnect(); run(); }
