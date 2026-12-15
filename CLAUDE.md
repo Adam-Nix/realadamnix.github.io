@@ -10,7 +10,7 @@ Do NOT propose full redesigns again unless he asks. Improve the existing site in
 - Accent is amber, defined once in styles.css (:root --primary-color / --accent-rgb / --on-primary, with dark-mode values in body.dark-mode). Never hard-code accent colours.
 - Hero is left-aligned, with a "Shot by me · New York City" credit (the photo is his).
 - Ideas offered but not yet chosen: interactive terminal using his real home lab, adding his Just Lift app as a project, a Dell results highlight strip, left-aligning the other pages' headers.
-- The editorial preview (previews/editorial.html) was rejected.
+- An editorial redesign (off-white, Fraunces serif, orange accent) was built and rejected.
 
 ## Known tells of AI/vibe-coded sites (from web research, Dec 2026; practitioner opinion, not hard evidence)
 - Typography: Inter / Roboto / Arial / system default everywhere; one font weight doing all the work.
