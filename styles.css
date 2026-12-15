@@ -333,7 +333,7 @@ a.chip { text-decoration: none; }
     .home-grid { grid-template-columns: minmax(0, 1fr); grid-template-areas: "prof" "edu" "stat" "cert" "exp" "skil" "term" "cont"; }
 }
 
-.profile { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 1.75rem; align-items: center; }
+.profile { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 1.75rem; align-items: start; }
 .avatar {
     width: clamp(140px, 18vw, 210px); aspect-ratio: 1; object-fit: cover; border-radius: 50%;
     border: 3px solid var(--accent); padding: 4px; background: var(--surface);
@@ -352,7 +352,7 @@ a.chip { text-decoration: none; }
 .badges a:hover { transform: translateY(-4px) rotate(-3deg); }
 .badges img { width: 100px; height: 100px; border-radius: var(--radius); }
 
-.stats { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); height: 100%; align-content: center; }
+.stats { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); }
 .stat { padding: .5rem .75rem; text-align: left; }
 .stat + .stat { border-left: 1px dashed var(--line-strong); }
 .stat-number { font: 700 clamp(2.2rem, 4vw, 3rem)/1 var(--font-mono); color: var(--accent); letter-spacing: -0.04em; }
