@@ -328,8 +328,8 @@ a.chip { text-decoration: none; }
 
 .profile { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 1.75rem; align-items: center; }
 .avatar {
-    width: clamp(140px, 18vw, 210px); aspect-ratio: 1; object-fit: cover; border-radius: var(--radius);
-    border: 1px solid var(--line-strong); padding: 0; background: var(--surface);
+    width: clamp(140px, 18vw, 210px); aspect-ratio: 1; object-fit: cover; border-radius: 50%;
+    border: 3px solid var(--accent); padding: 4px; background: var(--surface);
 }
 @media (max-width: 520px) {
     .profile { grid-template-columns: 1fr; }
