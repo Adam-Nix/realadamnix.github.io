@@ -3,14 +3,14 @@
 Adam's goal: redesign the site so it does NOT look AI-generated or like default Bootstrap.
 Read this before touching any HTML/CSS.
 
-## Chosen direction (Dec 2026): editorial / independent-studio look
-- Background warm off-white #F6F4EF; contrast sections deep charcoal #121211; ink #1A1A18; muted #5f5d56.
-- One accent, signal orange #E4572E, used sparingly (CTA button, underlines, dots). Never orange for small body text (contrast too low on off-white); orange buttons use ink text.
-- Fonts: Fraunces (headings, italic for emphasis) + Plus Jakarta Sans (body, labels). No other typefaces.
-- Asymmetric 12-column layouts, numbered work index (not card grids), generous whitespace, left-aligned.
-- Motion: subtle reveal on scroll and hover shifts only; respect prefers-reduced-motion.
-- No Bootstrap, no glow, no gradients, no night/dawn sky (dropped).
-- Reference preview: previews/editorial.html.
+## Current direction (Dec 2026): keep the existing site, make it more personal
+Adam reviewed many redesigns (space scene, dashboard, editorial, terminal, etc.) and prefers the site he has:
+dark navy cards, his own NYC skyline photo as the hero, the terminal demo, Bootstrap layout.
+Do NOT propose full redesigns again unless he asks. Improve the existing site in small steps.
+- Accent is amber, defined once in styles.css (:root --primary-color / --accent-rgb / --on-primary, with dark-mode values in body.dark-mode). Never hard-code accent colours.
+- Hero is left-aligned, with a "Shot by me · New York City" credit (the photo is his).
+- Ideas offered but not yet chosen: interactive terminal using his real home lab, adding his Just Lift app as a project, a Dell results highlight strip, left-aligning the other pages' headers.
+- The editorial preview (previews/editorial.html) was rejected.
 
 ## Known tells of AI/vibe-coded sites (from web research, Dec 2026; practitioner opinion, not hard evidence)
 - Typography: Inter / Roboto / Arial / system default everywhere; one font weight doing all the work.
