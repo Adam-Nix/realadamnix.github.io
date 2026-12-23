@@ -16,4 +16,8 @@
     <loc>https://adamnix.com/cv.html</loc>
     <priority>0.85</priority>
   </url>
+  <url>
+    <loc>https://adamnix.com/justlift</loc>
+    <priority>0.80</priority>
+  </url>
 </urlset>
